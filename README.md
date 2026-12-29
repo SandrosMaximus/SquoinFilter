@@ -44,3 +44,7 @@ Run the coin rules tests from the repository folder in PowerShell 7.
 Add-Type -Path (Resolve-Path src/CoinRules.cs, tests/CoinRulesTests.cs).Path
 [CoinRulesTests]::Run()
 ```
+
+## Credits
+
+This plugin was created with the help of GPT-6.2 Sol.
